@@ -551,7 +551,7 @@
 
   audioEl.addEventListener("error", () => {
     if (playingIndex === -1) return;
-    npStatus.textContent = "Suno audio could not be loaded. Try again in a moment.";
+    npStatus.textContent = "Audio could not be loaded. Try again in a moment.";
     npStatus.classList.add("err");
     isPlaying = false;
     updatePlayIcon();
